@@ -10,8 +10,17 @@
 <meta property="og:description" content="Spot, eventi e storytelling tra riprese reali e intelligenza artificiale generativa.">
 <meta property="og:image" content="https://i.ytimg.com/vi/enzo_1ZcEKw/maxresdefault.jpg">
 <meta name="theme-color" content="#10111a">
-<link rel="stylesheet" href="styles.css?v=compact">
+<link rel="stylesheet" href="styles.css?v=astral">
 <script src="script.js" defer></script>
+<style>
+.hero-image::before { content: none; }
+.hero-image .hero-photo { position: absolute; inset: 0 0 0 auto; width: 73%; height: 100%; object-fit: cover; object-position: center 37%; }
+.hero-image::after { background: linear-gradient(90deg, #10111a 6%, #10111af0 26%, #10111a18 65%, transparent), linear-gradient(0deg, #10111a 0%, transparent 36%); }
+@media (max-width: 680px) {
+  .hero-image .hero-photo { inset: 0; width: 100%; height: 82%; object-position: 64% center; }
+  .hero-image::after { background: linear-gradient(0deg, #10111a 14%, #10111ae8 35%, transparent 85%); }
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#lavori" data-t="skip">Vai ai progetti</a>
@@ -29,7 +38,7 @@
 </header>
 <main id="inizio">
   <section class="hero">
-    <div class="hero-image" aria-hidden="true"></div>
+    <div class="hero-image" aria-hidden="true"><img class="hero-photo" src="assets/enzo_1ZcEKw.jpg" alt="" fetchpriority="high" width="1280" height="720"></div>
     <div class="hero-content">
       <p class="eyebrow role" data-role>Videomaker &amp; AI Video Creator</p>
       <h1><span>Matteo</span><span>Di Mattia</span></h1>
