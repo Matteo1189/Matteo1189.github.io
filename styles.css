@@ -33,7 +33,7 @@ nav a:hover, footer a:hover { color: var(--accent) }
 .languages { justify-self: end; gap: .15rem; border: 1px solid var(--line); padding: .2rem; border-radius: 2rem }
 .languages button { background: transparent; border: 0; padding: .4rem .58rem; border-radius: 1rem; min-width: 2.2rem; font-size: .875rem }
 .languages button[aria-pressed=true] { color: var(--bg); background: var(--accent); font-weight: 700 }
-.hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: min(76svh, 52rem); overflow: clip; border-bottom: 1px solid var(--line) }
+.hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: clamp(24rem, 64svh, 42rem); overflow: clip; border-bottom: 1px solid var(--line) }
 .hero-image {
   position: absolute; z-index: -1; inset: 0;
   background:
@@ -41,24 +41,27 @@ nav a:hover, footer a:hover { color: var(--accent) }
     linear-gradient(0deg, #10111a 0%, transparent 50%),
     radial-gradient(ellipse at 70% 65%, #4f3d71, #10111a 67%);
 }
-.hero-image.has-cover::before {
-  content: ""; position: absolute; inset: -2% -2% -2% 20%; z-index: -1;
-  background: var(--hero-cover) center 38% / cover no-repeat; filter: saturate(.72);
+.hero-image::before {
+  content: ""; position: absolute; inset: 0 0 0 27%; z-index: 0;
+  background: var(--hero-cover, url("assets/enzo_1ZcEKw.jpg")) center 37% / cover no-repeat; filter: saturate(.85);
   transform: translate(var(--mx, 0), var(--my, 0)) scale(1.035);
   transition: transform .6s cubic-bezier(.2,.8,.2,1);
 }
 .hero-image::after {
-  content: ""; position: absolute; inset: 0;
-  background: repeating-linear-gradient(0deg, transparent 0 5px, #c9b8ff08 6px 7px);
+  content: ""; position: absolute; inset: 0; z-index: 1;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 5px, #c9b8ff08 6px 7px),
+    linear-gradient(90deg, #10111a 6%, #10111af0 26%, #10111a38 62%, #19132517),
+    linear-gradient(0deg, #10111a 0%, transparent 48%);
 }
-.hero-content { padding: clamp(4rem, 10vh, 8rem) var(--edge); max-width: 72rem }
+.hero-content { padding: clamp(3rem, 7vh, 5rem) var(--edge); max-width: 72rem }
 .eyebrow { color: var(--accent); margin: 0 0 1.3rem; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; font-size: .875rem }
 h1, h2, h3 { margin: 0; line-height: .96; letter-spacing: -.065em }
-h1 { font-size: clamp(4.5rem, 12vw, 12rem); text-transform: uppercase; font-weight: 850 }
+h1 { font-size: clamp(3.35rem, 7.7vw, 8rem); text-transform: uppercase; font-weight: 850 }
 h1 span { display: block; animation: title-in .85s cubic-bezier(.18,.84,.21,1) both }
 h1 span + span { color: var(--accent); animation-delay: .12s }
 @keyframes title-in { from { opacity: 0; transform: translateY(.32em); clip-path: inset(0 0 100% 0) } to { opacity: 1; transform: none; clip-path: inset(0) } }
-.hero-copy { color: var(--muted); font-size: clamp(1.07rem, 2vw, 1.38rem); margin: 1.6rem 0 1.75rem }
+.hero-copy { color: var(--muted); font-size: clamp(1rem, 1.45vw, 1.2rem); margin: 1.6rem 0 1.75rem }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; border-radius: .32rem; padding: .65rem 1rem; border: 1px solid var(--line); font-size: .93rem; font-weight: 650; transition: background .2s, color .2s, transform .2s }
 .button:hover { transform: translateY(-2px); border-color: var(--accent) }
 .primary { background: var(--accent); color: var(--bg); border-color: transparent }
@@ -66,9 +69,9 @@ h1 span + span { color: var(--accent); animation-delay: .12s }
 .secondary { background: #1416229c; color: var(--white) }
 .actions { flex-wrap: wrap }
 .frame { margin-inline: var(--edge) }
-.work, .about, .contact { padding-block: clamp(3.2rem, 8vw, 7.5rem); border-bottom: 1px solid var(--line) }
+.work, .about, .contact { padding-block: clamp(2.7rem, 5.5vw, 5.2rem); border-bottom: 1px solid var(--line) }
 .section-top { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.35rem }
-h2 { font-size: clamp(2.5rem, 6vw, 6.25rem) }
+h2 { font-size: clamp(2rem, 3.8vw, 4.1rem) }
 .controls { flex: 0 0 auto; gap: .55rem }
 .controls button, .close {
   display: grid; place-items: center; width: 2.7rem; height: 2.7rem; border: 1px solid var(--line);
@@ -91,12 +94,12 @@ h2 { font-size: clamp(2.5rem, 6vw, 6.25rem) }
 .card:hover .cover img { transform: scale(1.04) }
 .cover video { object-fit: contain; background: #0c0c13 }
 .card-copy { display: grid; align-content: start; gap: .85rem; padding: clamp(1rem, 2.5vw, 2rem) }
-.card h3 { font-size: clamp(1.5rem, 3.7vw, 3rem); line-height: 1.05 }
+.card h3 { font-size: clamp(1.4rem, 2.5vw, 2.3rem); line-height: 1.05 }
 .card-copy p { margin: 0; color: var(--muted); line-height: 1.5 }
 .card-copy .eyebrow { color: var(--accent); font-size: .82rem; margin: 0 }
 .card-copy .actions { margin-top: .2rem; gap: .55rem }
 .about { display: grid; grid-template-columns: 1fr auto; gap: 2rem }
-.bio, .contact p { color: var(--muted); font-size: clamp(1.07rem, 2vw, 1.38rem); line-height: 1.58; max-width: 48ch }
+.bio, .contact p { color: var(--muted); font-size: clamp(1rem, 1.45vw, 1.2rem); line-height: 1.58; max-width: 48ch }
 .bio { max-width: 62ch }
 .skills { padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .6rem }
 .skills li { border-top: 1px solid var(--line); padding-top: .7rem; margin-right: .8rem }
@@ -104,17 +107,18 @@ h2 { font-size: clamp(2.5rem, 6vw, 6.25rem) }
 .contact h2 { color: var(--accent) }
 footer { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; color: var(--muted) }
 dialog {
-  width: min(94vw, 62rem); max-height: 92svh; border: 1px solid var(--line); border-radius: .7rem;
-  padding: clamp(1rem, 3vw, 2.25rem); color: var(--white); background: var(--surface);
+  width: min(94vw, 52rem); max-height: 90svh; border: 1px solid var(--line); border-radius: .7rem;
+  padding: clamp(.85rem, 2vw, 1.35rem); color: var(--white); background: var(--surface);
 }
 dialog::backdrop { background: #090910dc; backdrop-filter: blur(8px) }
 body:has(dialog[open]) { overflow: hidden }
-.dialog-top { display: flex; align-items: start; justify-content: space-between; gap: 1rem; margin-bottom: 1rem }
-.dialog-top h2 { font-size: clamp(1.5rem, 4vw, 3rem); line-height: 1.1 }
+.dialog-top { display: flex; align-items: start; justify-content: space-between; gap: .75rem; margin-bottom: .75rem }
+.dialog-top .close { flex-shrink: 0 }
+.dialog-top h2 { font-size: clamp(1.25rem, 2.6vw, 2rem); line-height: 1.15 }
 #dialog-body { line-height: 1.65 }
 #dialog-body p { max-width: 66ch }
-.player { display: block; width: 100%; aspect-ratio: 16/9; border: 0; background: #08080d; margin: 0 auto 1rem }
-.player.vertical { width: min(100%, 34svh); aspect-ratio: 9/16 }
+.player { display: block; width: min(100%, 110svh, 48rem); aspect-ratio: 16/9; border: 0; background: #08080d; margin: 0 auto }
+.player.vertical { width: min(100%, 29svh, 19rem); aspect-ratio: 9/16 }
 .reveal.entered { animation: rise .6s both }
 @keyframes rise { from { opacity: .35; transform: translateY(1.1rem) } to { opacity: 1; transform: none } }
 @media (max-width: 680px) {
@@ -124,8 +128,8 @@ body:has(dialog[open]) { overflow: hidden }
   .hero { min-height: 70svh; align-items: end }
   .hero-content { padding-block: 6rem 2.7rem }
   .hero-image { background: linear-gradient(0deg,#10111a 0%,#10111abf 42%,#10111a10 100%), radial-gradient(ellipse at 70% 30%, #4f3d71, #10111a 75%) }
-  .hero-image.has-cover::before { inset: 0 0 20% 0; background-position: 64% center }
-  h1 { font-size: clamp(3.2rem, 12vw, 5.8rem) }
+  .hero-image::before { inset: 0 0 20% 0; background-position: 64% center }
+  h1 { font-size: clamp(2.6rem, 10vw, 4.25rem) }
   .section-top { align-items: center }
   .controls { gap: .3rem }
   .controls button { width: 2.25rem; height: 2.25rem }
@@ -136,17 +140,11 @@ body:has(dialog[open]) { overflow: hidden }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important }
-  .hero-image.has-cover::before, .card:hover .cover img, .button:hover { transform: none }
-}
-.hero-image.has-cover::after {
-  background:
-    repeating-linear-gradient(0deg, transparent 0 5px, #c9b8ff08 6px 7px),
-    linear-gradient(90deg, #10111a 6%, #10111af0 26%, #10111a40 66%, #19132530),
-    linear-gradient(0deg, #10111a 0%, transparent 58%);
+  .hero-image::before, .card:hover .cover img, .button:hover { transform: none }
 }
 .gallery::after { content: ""; flex: 0 0 max(0px, calc(100% - min(78%, 55rem) - 1rem)) }
 @media (max-width: 680px) {
-  .hero-image.has-cover::after { background: linear-gradient(0deg, #10111a 12%, #10111abf 42%, #10111a20 100%) }
+  .hero-image::after { background: linear-gradient(0deg, #10111a 12%, #10111abf 42%, #10111a20 100%) }
   .gallery::after { flex-basis: max(0px, calc(11% - 1rem)) }
 }
 .contact h2 { white-space: pre-line }
