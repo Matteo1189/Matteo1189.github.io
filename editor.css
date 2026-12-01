@@ -1,0 +1,11 @@
+.editor-frame { width: min(92vw, 65rem); margin: 3rem auto; }
+.editor h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); text-transform: none; }
+.editor h2 { font-size: 2rem; margin-block: 1.5rem 1rem; }
+.editor p { color: var(--muted); line-height: 1.55; }
+.editor details { padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .45rem; margin-bottom: .65rem; background: var(--surface); }
+.editor summary { font-weight: 700; cursor: pointer; }
+.editor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .9rem; margin-block: 1rem; }
+.editor label { display: block; color: var(--muted); }
+.editor :is(input:not([type=checkbox]), textarea, select) { display: block; width: 100%; padding: .6rem; margin-top: .35rem; background: var(--bg); color: var(--white); border: 1px solid var(--line); border-radius: .25rem; }
+.editor textarea { min-height: 6rem; resize: vertical; }
+.editor .wide { grid-column: 1 / -1; }

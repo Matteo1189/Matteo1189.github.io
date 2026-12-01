@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matteo Di Mattia | Videomaker &amp; AI Video Creator</title>
+<meta name="description" content="Portfolio video di Matteo Di Mattia. Spot, eventi e storytelling tra riprese reali e intelligenza artificiale generativa.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matteo Di Mattia | Videomaker &amp; AI Video Creator">
+<meta property="og:description" content="Spot, eventi e storytelling tra riprese reali e intelligenza artificiale generativa.">
+<meta property="og:image" content="https://i.ytimg.com/vi/enzo_1ZcEKw/maxresdefault.jpg">
+<meta name="theme-color" content="#10111a">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#lavori" data-t="skip">Vai ai progetti</a>
+<header class="masthead">
+  <a href="#inizio" class="signature" data-name>Matteo Di Mattia</a>
+  <nav aria-label="Menu" data-label="nav">
+    <a href="#lavori" data-t="navWork">Lavori</a>
+    <a href="#profilo" data-t="navAbout">Chi sono</a>
+    <a href="#contatti" data-t="navContact">Contatti</a>
+  </nav>
+  <div class="languages" role="group" aria-label="Lingua" data-label="language">
+    <button type="button" lang="it" data-lang="it" aria-pressed="true">IT</button>
+    <button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+<main id="inizio">
+  <section class="hero">
+    <div class="hero-image" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="eyebrow role" data-role>Videomaker &amp; AI Video Creator</p>
+      <h1><span>Matteo</span><span>Di Mattia</span></h1>
+      <p class="hero-copy" data-t="intro">Dalle riprese reali ai mondi generati con l’AI.</p>
+      <div class="actions">
+        <a class="button primary" href="#lavori" data-t="explore">Esplora i progetti</a>
+        <a class="button secondary" href="#contatti" data-t="contact">Contattami</a>
+      </div>
+    </div>
+    <a class="hero-credit" href="#lavori" hidden></a>
+  </section>
+  <section class="work frame reveal" id="lavori" aria-labelledby="work-heading">
+    <div class="section-top">
+      <h2 id="work-heading" data-t="works">Lavori selezionati</h2>
+      <div class="controls">
+        <button id="prev" type="button" aria-label="Progetto precedente" data-label="prev">‹</button>
+        <span id="position" aria-live="polite"></span>
+        <button id="next" type="button" aria-label="Progetto successivo" data-label="next">›</button>
+      </div>
+    </div>
+    <div id="filters" class="filters" role="group" aria-label="Filtri progetti" data-label="filters"></div>
+    <div id="gallery" class="gallery" tabindex="0" role="region" aria-label="Galleria progetti" data-label="gallery"></div>
+    <p id="status" role="status" hidden></p>
+  </section>
+  <section class="about frame reveal" id="profilo">
+    <div>
+      <h2 data-t="navAbout">Chi sono</h2>
+      <div id="bio" class="bio"></div>
+      <ul class="skills">
+        <li data-t="skill1">Direzione creativa e storytelling</li>
+        <li data-t="skill2">Riprese e montaggio</li>
+        <li data-t="skill3">Produzione video con AI</li>
+      </ul>
+    </div>
+    <img id="portrait" hidden loading="lazy" alt="Matteo Di Mattia">
+  </section>
+  <section class="contact frame reveal" id="contatti">
+    <h2 data-t="pitch">Parliamo del tuo<br>prossimo video.</h2>
+    <p data-t="pitchBody">Per colloqui, collaborazioni e progetti video.</p>
+    <div class="actions" id="contact-links"></div>
+  </section>
+</main>
+<footer class="frame"><span>© <span data-name>Matteo Di Mattia</span></span><a href="#inizio" data-t="top">Torna in alto</a></footer>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <div class="dialog-top">
+    <h2 id="dialog-title"></h2>
+    <button type="button" class="close" aria-label="Chiudi" data-label="close" autofocus>×</button>
+  </div>
+  <div id="dialog-body"></div>
+</dialog>
+</body>
+</html>
