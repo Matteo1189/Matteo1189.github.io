@@ -8,3 +8,29 @@ if(video){
 for(const button of document.querySelectorAll('.player button'))button.onclick=()=>{
  const box=button.parentElement,iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+box.dataset.id+'?autoplay=1&playsinline=1';iframe.title=box.dataset.title;iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';iframe.allowFullscreen=true;box.replaceChildren(iframe);iframe.focus()
 };
+
+const filmDialog = document.querySelector('#film-dialog');
+if (filmDialog && typeof filmDialog.showModal === 'function') {
+  const filmLink = document.querySelector('.hero .play');
+  const film = filmDialog.querySelector('video');
+  let resumeCover = false;
+
+  filmLink.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    resumeCover = !video.paused;
+    video.pause();
+    filmDialog.showModal();
+    if (!film.src) film.src = filmLink.href;
+    film.currentTime = 0;
+    film.play().catch(() => {});
+  });
+
+  filmDialog.addEventListener('close', () => {
+    film.pause();
+    filmLink.focus({preventScroll: true});
+    if (resumeCover && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      video.play().catch(() => {});
+    }
+  });
+}

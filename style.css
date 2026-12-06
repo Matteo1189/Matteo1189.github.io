@@ -4,3 +4,24 @@
 .stills{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0}.stills img{width:100%;display:block}.player:has(iframe) img{display:none}.frame img{color:transparent}
 @media(min-width:701px){.hero .credit{background:#12141499;padding:4px 8px;border-radius:3px}.hero h1{max-width:7ch}}
 @media(max-width:700px){.hero{display:block;min-height:0;padding-top:56.25%;background:#191b1a}.hero video,.hero picture{height:auto;aspect-ratio:16/9;object-fit:contain;inset:0 auto auto 0}.hero picture img{height:100%;object-fit:contain}.hero:after{display:none}.hero .wrap{padding:21px 0 23px}.hero h1{font-size:clamp(2.35rem,9vw,3.8rem);margin:8px 0 10px}.hero .play{margin-top:14px}.hero .credit{top:12px;bottom:auto;left:auto;right:4%}.credit span{display:none}.stills{grid-template-columns:1fr}}
+#film-dialog {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  border: 0;
+  background: #101110;
+  color: #fff;
+}
+#film-dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 8px; }
+#film-dialog::backdrop { background: #101110; }
+#film-dialog form { margin: 0; justify-self: end; }
+.film-close { min-height: 44px; padding: 6px 16px; border: 1px solid #aa9470; border-radius: 24px; color: #fff; background: #222; font: inherit; cursor: pointer; }
+.film-close span { color: #d7b178; font-size: 1.3em; vertical-align: middle; }
+#film-dialog video { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+html:has(#film-dialog[open]) { overflow: hidden; }
