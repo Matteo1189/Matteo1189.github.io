@@ -5,9 +5,21 @@ if(video){
  function prepare(){video.pause();if(!reduce.matches)video.play().catch(label);label()}
  video.addEventListener('play',label);video.addEventListener('pause',label);btn.onclick=()=>video.paused?video.play().catch(label):video.pause();reduce.addEventListener('change',prepare);prepare()
 }
-for(const button of document.querySelectorAll('.player button'))button.onclick=()=>{
- const box=button.parentElement,iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+box.dataset.id+'?autoplay=1&playsinline=1';iframe.title=box.dataset.title;iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';iframe.allowFullscreen=true;box.replaceChildren(iframe);iframe.focus()
-};
+for (const button of document.querySelectorAll('.player button')) {
+  const box = button.parentElement;
+  const action = document.documentElement.lang === 'en' ? 'Play' : 'Riproduci';
+  button.textContent = action;
+  button.setAttribute('aria-label', action + ' ' + box.dataset.title);
+  button.onclick = () => {
+    const iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.id + '?autoplay=1&playsinline=1';
+    iframe.title = box.dataset.title;
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.allowFullscreen = true;
+    box.replaceChildren(iframe);
+    iframe.focus();
+  };
+}
 
 const filmDialog = document.querySelector('#film-dialog');
 if (filmDialog && typeof filmDialog.showModal === 'function') {
