@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
-Sitemap: https://matteo1189.github.io/sitemap.xml
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://www.matteodimattia.com/sitemap.xml
