@@ -46,3 +46,35 @@ if (filmDialog && typeof filmDialog.showModal === 'function') {
     }
   });
 }
+
+document.querySelectorAll('.whale').forEach(figure => {
+  const film = figure.querySelector('video');
+  const study = figure.querySelector('img');
+  const caption = figure.querySelector('[aria-live]');
+  const choices = figure.querySelectorAll('[data-choice]');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let started = false;
+  function playScene() {
+    film.currentTime = 0;
+    film.play().catch(() => {});
+  }
+  choices.forEach(button => button.addEventListener('click', () => {
+    started = true;
+    const scene = button.dataset.choice;
+    figure.dataset.scene = scene;
+    caption.textContent = caption.dataset[scene];
+    choices.forEach(choice => choice.setAttribute('aria-pressed', String(choice === button)));
+    study.setAttribute('aria-hidden', String(scene !== 'study'));
+    film.setAttribute('aria-hidden', String(scene !== 'final'));
+    if (scene === 'final') playScene();
+    else film.pause();
+  }));
+  figure.querySelector('.whale-switch').hidden = false;
+  new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) film.pause();
+    else if (!started && entry.intersectionRatio >= .5 && !motion.matches) {
+      started = true;
+      playScene();
+    }
+  }, {threshold:[0,.5]}).observe(film);
+});
