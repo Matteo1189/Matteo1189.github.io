@@ -1,0 +1,12 @@
+
+.mdm-privacy-links{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding-top:18px;padding-bottom:18px;font-size:.83rem}
+.mdm-privacy-links a,.mdm-privacy-links button{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.mdm-privacy-links button{font:inherit;background:none;border:0;padding:0;cursor:pointer}
+.mdm-cookie{position:fixed;z-index:2147483640;bottom:16px;left:16px;width:min(450px,calc(100% - 32px));box-sizing:border-box;padding:20px;border:1px solid #6f6045;border-radius:12px;background:#171717;color:#f5f0e7;box-shadow:0 12px 48px #0008;font:inherit;font-size:14px;line-height:1.55;max-height:calc(100dvh - 32px);overflow:auto}
+.mdm-cookie[hidden]{display:none!important}.mdm-cookie h2{font-size:19px;line-height:1.2;letter-spacing:normal;margin:0 0 8px;color:inherit}.mdm-cookie p{margin:0 0 12px;color:inherit;font-size:14px}
+.mdm-cookie a{color:#e0bb78;text-decoration:underline}.mdm-cookie-actions{display:flex;flex-wrap:wrap;gap:8px}.mdm-cookie-actions button{flex:1 1 125px;min-height:44px;background:#262421;color:#f5f0e7;border:1px solid #c6a367;border-radius:7px;cursor:pointer;padding:9px 10px;font:inherit;font-weight:600}
+.mdm-cookie button:focus-visible,.mdm-video-play:focus-visible,.mdm-privacy-links button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.mdm-video-gate{position:relative;z-index:1;display:grid;justify-items:center;gap:9px;text-align:center;padding:12px;max-width:min(94%,440px);color:#fff;background:#141414e8;border:1px solid #8a7047;border-radius:10px;font-size:13px;line-height:1.35}
+.mdm-video-gate a{color:inherit;text-decoration:underline}.mdm-video-gate .mdm-video-play{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;background:#262421;border:1px solid #c6a367;border-radius:6px;color:#fff;text-decoration:none;font-weight:600}.mdm-video-gate .mdm-video-play:before{content:"▶";margin-right:8px;color:#e0bb78}
+.mdm-policy{max-width:780px;margin:0 auto;padding:70px 22px 40px;line-height:1.7}.mdm-policy h1{font-size:clamp(28px,5vw,46px);line-height:1.15}.mdm-policy h2{font-size:22px;margin-top:24px;line-height:1.3}.mdm-policy a{color:#e0bb78;text-decoration:underline;overflow-wrap:anywhere}.mdm-policy p{margin:12px 0}.mdm-policy button{font:inherit;cursor:pointer}
+@media(max-width:500px){.mdm-cookie{bottom:8px;left:8px;width:calc(100% - 16px);padding:15px}.mdm-video-gate{font-size:11px;padding:8px}}
