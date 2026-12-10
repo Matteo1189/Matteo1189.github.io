@@ -71,3 +71,24 @@ document.querySelectorAll('.whale').forEach(figure => {
     if (!entry.isIntersecting) film.pause();
   }, {threshold:[0,.5]}).observe(film);
 });
+
+document.querySelectorAll('.links a[href^="mailto:"]').forEach(link => {
+  const links = link.closest('.links');
+  const address = link.getAttribute('href').slice(7).split('?')[0];
+  const english = document.documentElement.lang === 'en';
+  const details = document.createElement('p');
+  details.hidden = true;
+
+  const gmail = document.createElement('a');
+  gmail.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(address);
+  gmail.target = '_blank';
+  gmail.rel = 'noopener noreferrer';
+  gmail.textContent = english ? 'Write in Gmail' : 'Scrivi con Gmail';
+  gmail.style.textDecoration = 'underline';
+  details.append(address + ' · ', gmail);
+  links.after(details);
+
+  link.addEventListener('click', () => {
+    details.hidden = false;
+  });
+});
