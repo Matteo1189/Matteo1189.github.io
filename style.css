@@ -105,3 +105,11 @@ html:has(#film-dialog[open]) { overflow: hidden; }
   #contatti .links { grid-template-columns: 1fr; gap: 10px; }
   #contatti .links a { min-height: 52px; }
 }
+
+.contact-message:not([hidden]) { display:grid; gap:16px; max-width:720px; margin:32px auto; padding:24px; border:1px solid var(--rule); border-radius:12px; }
+.contact-message label { display:grid; gap:6px; }
+.contact-message input,.contact-message textarea { box-sizing:border-box; width:100%; padding:12px; background:var(--ink); color:var(--paper); border:1px solid #827e76; border-radius:5px; font:inherit; }
+.contact-message textarea { resize:vertical; }
+.contact-message button { justify-self:start; background:var(--gold); color:#171717; border:0; border-radius:5px; padding:12px 20px; font:inherit; cursor:pointer; }
+.contact-message a { text-decoration:underline; }
+.contact-message [role="status"]:empty { display:none; }

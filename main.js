@@ -71,3 +71,56 @@ document.querySelectorAll('.whale').forEach(figure => {
     if (!entry.isIntersecting) film.pause();
   }, {threshold:[0,.5]}).observe(film);
 });
+
+const emailContact = document.querySelector('#contatti .links a[href^="mailto:"]');
+if (emailContact) {
+  const en = document.documentElement.lang === 'en';
+  const address = emailContact.getAttribute('href').slice(7);
+  const formId = ''; // Set to the verified Formspree form ID before publication.
+  const form = document.createElement('form');
+  form.id = 'contact-message';
+  form.className = 'wrap contact-message';
+  form.hidden = true;
+  form.method = 'post';
+  form.innerHTML = `
+    <p>${en ? 'To' : 'Destinatario'} · <strong></strong></p>
+    <label>${en ? 'Your email' : 'La tua email'} <input name="email" type="email" autocomplete="email" required></label>
+    <label>${en ? 'Message' : 'Messaggio'} <textarea name="message" rows="5" required></textarea></label>
+    <p>${en ? 'Sent via Formspree.' : 'Invio tramite Formspree.'} <a href="${en ? '/en/privacy/' : '/privacy/'}">Privacy</a></p>
+    <button type="submit">${en ? 'Send message' : 'Invia messaggio'}</button>
+    <p role="status" aria-live="polite"></p>`;
+  form.querySelector('strong').textContent = address;
+  if (formId) {
+    form.action = 'https://formspree.io/f/' + formId;
+    emailContact.closest('.wrap').after(form);
+    emailContact.setAttribute('aria-controls', form.id);
+    emailContact.setAttribute('aria-expanded', 'false');
+    emailContact.addEventListener('click', event => {
+      event.preventDefault();
+      form.hidden = !form.hidden;
+      emailContact.setAttribute('aria-expanded', String(!form.hidden));
+      if (!form.hidden) form.elements.email.focus();
+    });
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      const send = form.querySelector('button');
+      if (send.disabled) return;
+      send.disabled = true;
+      const status = form.querySelector('[role="status"]');
+      status.textContent = en ? 'Sending…' : 'Invio in corso…';
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST', headers: {Accept: 'application/json'}, body: new FormData(form)
+        });
+        if (!response.ok) throw new Error('Submission failed');
+        form.reset();
+        status.textContent = en ? 'Message sent. Thank you!' : 'Messaggio inviato. Grazie!';
+      } catch {
+        status.textContent = en ? 'Could not confirm delivery. Your message is still here.' :
+          'Invio non confermato. Il tuo messaggio è ancora qui.';
+      } finally {
+        send.disabled = false;
+      }
+    });
+  }
+}
