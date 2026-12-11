@@ -107,8 +107,11 @@ if (emailContact) {
     const status = form.querySelector('[role="status"]');
     status.textContent = en ? 'Sending…' : 'Invio in corso…';
     try {
+      const data = new FormData(form);
+      const reference = crypto.randomUUID().slice(0, 8).toUpperCase();
+      data.set('subject', `Portfolio · ${form.elements.email.value.trim()} · ${reference}`);
       const response = await fetch(form.action, {
-        method: 'POST', headers: {Accept: 'application/json'}, body: new FormData(form)
+        method: 'POST', headers: {Accept: 'application/json'}, body: data
       });
       if (!response.ok) throw new Error('Submission failed');
       form.reset();
