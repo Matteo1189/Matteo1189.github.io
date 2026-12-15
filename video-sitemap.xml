@@ -90,4 +90,26 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/QYSAV27JIGQ</video:player_loc>
     </video:video>
   </url>
+  <url>
+    <loc>https://www.matteodimattia.com/lavori/kromiq-shift-01/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/kromiq-shift-01.webp</video:thumbnail_loc>
+      <video:title>KROMIQ — SHIFT-01</video:title>
+      <video:description>Spot pubblicitario AI per KROMIQ SHIFT-01, un concept di sneakers che unisce movimento, colori pop e cultura urbana.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/iXvpvyWbzsc</video:player_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-12-15</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.matteodimattia.com/en/work/kromiq-shift-01/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/kromiq-shift-01.webp</video:thumbnail_loc>
+      <video:title>KROMIQ — SHIFT-01</video:title>
+      <video:description>AI commercial for KROMIQ SHIFT-01, a sneaker concept combining movement, pop colors and urban culture.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/iXvpvyWbzsc</video:player_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-12-15</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
