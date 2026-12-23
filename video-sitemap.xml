@@ -5,7 +5,7 @@
     <video:video>
       <video:thumbnail_loc>https://www.matteodimattia.com/assets/enzo_1ZcEKw.jpg</video:thumbnail_loc>
       <video:title>Astral — The Power of Time</video:title>
-      <video:description>Spot pubblicitario AI per un orologio: ideazione e produzione di Matteo Di Mattia, con una narrazione che ribalta i codici del lusso.</video:description>
+      <video:description>In Astral — The Power of Time un orologio colorato ribalta i codici del lusso. Guarda lo spot realizzato con intelligenza artificiale da Matteo Di Mattia.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/enzo_1ZcEKw</video:player_loc>
     </video:video>
   </url>
@@ -14,7 +14,7 @@
     <video:video>
       <video:thumbnail_loc>https://www.matteodimattia.com/assets/enzo_1ZcEKw.jpg</video:thumbnail_loc>
       <video:title>Astral — The Power of Time</video:title>
-      <video:description>AI watch commercial conceived and produced by Matteo Di Mattia, using storytelling to challenge the conventions of luxury advertising.</video:description>
+      <video:description>In Astral — The Power of Time, a playful watch upends the rules of luxury advertising. Watch the AI commercial by Matteo Di Mattia.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/enzo_1ZcEKw</video:player_loc>
     </video:video>
   </url>
@@ -34,42 +34,6 @@
       <video:title>Emora Candle</video:title>
       <video:description>Product video and emotional storytelling: three everyday scenes explore the feelings associated with lighting a candle.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/Vn56Cttnwic</video:player_loc>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.matteodimattia.com/lavori/non-serve/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://www.matteodimattia.com/assets/mars-bar.webp</video:thumbnail_loc>
-      <video:title>Non serve che esista</video:title>
-      <video:description>Film realizzato con intelligenza artificiale da Matteo Di Mattia: un bancone diventa un set su Marte, esplorando il potenziale della produzione AI.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/2zog3KUns-4</video:player_loc>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.matteodimattia.com/en/work/non-serve/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://www.matteodimattia.com/assets/mars-bar.webp</video:thumbnail_loc>
-      <video:title>Non serve che esista</video:title>
-      <video:description>An AI film by Matteo Di Mattia transforms a familiar bar into a set on Mars, exploring the creative potential of AI filmmaking.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/2zog3KUns-4</video:player_loc>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.matteodimattia.com/lavori/mossi-bar/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://www.matteodimattia.com/assets/_wc9kRVTmvg.jpg</video:thumbnail_loc>
-      <video:title>Mossi Bar</video:title>
-      <video:description>Montaggio video verticale per un evento al Mossi Bar, con musica originale e ritmo pensato per promuovere il locale sui social media.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/_wc9kRVTmvg</video:player_loc>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.matteodimattia.com/en/work/mossi-bar/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://www.matteodimattia.com/assets/_wc9kRVTmvg.jpg</video:thumbnail_loc>
-      <video:title>Mossi Bar</video:title>
-      <video:description>Vertical event video for Mossi Bar, edited with original music and pacing designed for social media promotion.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/_wc9kRVTmvg</video:player_loc>
     </video:video>
   </url>
   <url>
@@ -93,7 +57,7 @@
   <url>
     <loc>https://www.matteodimattia.com/lavori/kromiq-shift-01/</loc>
     <video:video>
-      <video:thumbnail_loc>https://www.matteodimattia.com/assets/kromiq-skate.webp</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/kromiq-portrait.webp</video:thumbnail_loc>
       <video:title>KROMIQ — SHIFT-01</video:title>
       <video:description>Spot pubblicitario AI per KROMIQ SHIFT-01, un concept di sneakers che unisce movimento, colori pop e cultura urbana.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/iXvpvyWbzsc</video:player_loc>
@@ -104,12 +68,70 @@
   <url>
     <loc>https://www.matteodimattia.com/en/work/kromiq-shift-01/</loc>
     <video:video>
-      <video:thumbnail_loc>https://www.matteodimattia.com/assets/kromiq-skate.webp</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/kromiq-portrait.webp</video:thumbnail_loc>
       <video:title>KROMIQ — SHIFT-01</video:title>
       <video:description>AI commercial for KROMIQ SHIFT-01, a sneaker concept combining movement, pop colors and urban culture.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/iXvpvyWbzsc</video:player_loc>
       <video:duration>40</video:duration>
       <video:publication_date>2026-12-15</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.matteodimattia.com/lavori/mossi-bar/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/_wc9kRVTmvg.jpg</video:thumbnail_loc>
+      <video:title>Mossi Bar</video:title>
+      <video:description>Montaggio video verticale per un evento al Mossi Bar, con musica originale e ritmo pensato per promuovere il locale sui social media.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_wc9kRVTmvg</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.matteodimattia.com/en/work/mossi-bar/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/_wc9kRVTmvg.jpg</video:thumbnail_loc>
+      <video:title>Mossi Bar</video:title>
+      <video:description>Vertical event video for Mossi Bar, edited with original music and pacing designed for social media promotion.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_wc9kRVTmvg</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.matteodimattia.com/lavori/non-serve/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/mars-bar.webp</video:thumbnail_loc>
+      <video:title>Non serve che esista</video:title>
+      <video:description>Film realizzato con intelligenza artificiale da Matteo Di Mattia: un bancone diventa un set su Marte, esplorando il potenziale della produzione AI.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/2zog3KUns-4</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.matteodimattia.com/en/work/non-serve/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/mars-bar.webp</video:thumbnail_loc>
+      <video:title>Non serve che esista</video:title>
+      <video:description>An AI film by Matteo Di Mattia transforms a familiar bar into a set on Mars, exploring the creative potential of AI filmmaking.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/2zog3KUns-4</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.matteodimattia.com/lavori/xrc-max-rally-2027/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/xrc-max-rally-2027-curva.jpg</video:thumbnail_loc>
+      <video:title>XRC Max Rally 2027</video:title>
+      <video:description>Uno spot sul rally creato con l’AI da Matteo Di Mattia. In 46 secondi passi dall’abitacolo al pubblico sullo sterrato, tra salti e tornanti.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/h4KmgU9hVK4</video:player_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-12-14</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.matteodimattia.com/en/work/xrc-max-rally-2027/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.matteodimattia.com/assets/xrc-max-rally-2027-curva.jpg</video:thumbnail_loc>
+      <video:title>XRC Max Rally 2027</video:title>
+      <video:description>A 46-second AI rally commercial by Matteo Di Mattia. Follow the race from the cockpit to the crowd on a dusty hairpin.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/h4KmgU9hVK4</video:player_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-12-14</video:publication_date>
     </video:video>
   </url>
 </urlset>
